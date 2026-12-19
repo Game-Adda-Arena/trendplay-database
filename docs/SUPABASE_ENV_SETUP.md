@@ -1,4 +1,4 @@
-# GAMEADDA ARENA — Complete Supabase Environment Setup Template
+# TRENDPLAY — Complete Supabase Environment Setup Template
 
 Use this guide to fill your **local** `.env.local` (Next.js repos) and `.env` (database repo) files in one pass.
 

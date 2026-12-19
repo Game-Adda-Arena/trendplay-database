@@ -1,6 +1,6 @@
-# GAMEADDA ARENA — Database (`gameadda-database`)
+# TRENDPLAY — Database (`gameadda-database`)
 
-Version-controlled Supabase PostgreSQL migrations, RLS policies, SQL functions, triggers, indexes, storage policies, and seed data for **GAMEADDA ARENA**.
+Version-controlled Supabase PostgreSQL migrations, RLS policies, SQL functions, triggers, indexes, storage policies, and seed data for **TRENDPLAY**.
 
 ## Structure
 
