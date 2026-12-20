@@ -6,7 +6,8 @@ All 23 public tables enforce **Row Level Security (`ENABLE ROW LEVEL SECURITY`)*
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `profiles` | No | Own / Admin | Update own (cannot flip `is_guest`) | Backend `service_role` | Created via `on_auth_user_created` trigger |
 | `player_preferences` | No | Own | Own | Backend `service_role` | Non-sensitive UX prefs |
-| `games` | Active only | Active / Admin | No | `super_admin`/`admin`/`editor` | Public catalog |
+| `games` | Active only | Active / Admin | No | `super_admin`/`admin`/`editor` | Public catalog; `is_active` synced to `status <> 'hidden'` via trigger |
+| `game_status_public` | Non-hidden | Non-hidden | No | Read-only view | Exposes `slug, title, status, maintenance_message, maintenance_until`; expired `maintenance_until` auto-treated as `live` |
 | `player_stats` | No | Own / Admin | **Blocked** | Backend `service_role` | Anti-cheat: server computes stats |
 | `player_streaks` | No | Own / Admin | **Blocked** | Backend `service_role` | IST-date validated server-side |
 | `achievements` | Active only | Active / Admin | No | `super_admin`/`admin` | Catalog definitions |
