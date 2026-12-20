@@ -2,6 +2,9 @@
 -- TRENDPLAY — Phase H: Game Status (live / maintenance / hidden) + 26 Games
 -- ============================================================================
 
+-- 0. Ensure 'board' exists in game_category enum
+ALTER TYPE public.game_category ADD VALUE IF NOT EXISTS 'board';
+
 -- 1. Add status columns to public.games
 ALTER TABLE public.games
   ADD COLUMN IF NOT EXISTS status text NOT NULL DEFAULT 'live',
