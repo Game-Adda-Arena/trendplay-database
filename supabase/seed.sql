@@ -57,5 +57,6 @@ VALUES
   ('maintenance_mode', 'false'::jsonb, 'Toggle maintenance banner across public clients', true),
   ('multiplayer_enabled', 'true'::jsonb, 'Enable Realtime multiplayer rooms', true),
   ('guest_play_enabled', 'true'::jsonb, 'Allow single-player games without registration', true),
-  ('leaderboard_max_limit', '50'::jsonb, 'Max rows returned by leaderboard endpoints', false)
+  ('leaderboard_max_limit', '50'::jsonb, 'Max rows returned by leaderboard endpoints', false),
+  ('rewarded_ads', '{"enabled": false, "adClientId": "", "adSlotId": "", "rewardCoins": 20, "dailyLimit": 5, "cooldownSec": 60}'::jsonb, 'Google AdSense H5 Games Ads rewarded configuration', true)
 ON CONFLICT (key) DO NOTHING;
